@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio - LaPloteina</title>
+    <!-- Mis estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body id="arriba">
+
+    <!-- Cabecera: logo y menú -->
+    <header>
+        <a class="logo" href="index.html">
+            <img src="img/logo.png" alt="Logo de LaPloteina" width="300" height="85">
+        </a>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html" class="activa">Inicio</a></li>
+                <li><a href="paginas/catalogo.html">Catálogo</a></li>
+                <li><a href="paginas/gold-standard.html">Gold Standard</a></li>
+                <li><a href="paginas/evolate.html">Evolate</a></li>
+                <li><a href="paginas/contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Cuerpo de la página -->
+    <main>
+        <!-- Portada -->
+        <section class="portada">
+            <article>
+                <h1>Elige tu proteína</h1>
+                <p>En LaPloteina comparamos 20 proteínas en polvo de 5 marcas y te decimos cuáles puntúan mejor.</p>
+                <a class="boton" href="paginas/catalogo.html">Ver el catálogo</a>
+                <a class="boton" href="paginas/contacto.html">Contacto</a>
+            </article>
+            <!-- Tres proteínas de marcas distintas -->
+            <article class="portada-fotos">
+                <a href="paginas/gold-standard.html"><img class="foto" src="img/productos/on-gold-standard.jpg" alt="Bolsa de Gold Standard 100% Whey, sabor banana cream" width="160" height="190"></a>
+                <a href="paginas/evolate.html"><img class="foto" src="img/productos/hsn-evolate.jpg" alt="Bolsa de Evolate 2.0 de HSN" width="200" height="238"></a>
+                <a href="paginas/catalogo.html"><img class="sin-foto" src="img/productos/prozis-isolate.svg" alt="Dibujo de un bote de 100% Real Whey Isolate" width="160" height="192"></a>
+            </article>
+        </section>
+
+        <!-- Resumen de las páginas -->
+        <section>
+            <h2>Qué vas a encontrar</h2>
+            <section class="contenedor">
+                <article class="caja">
+                    <h3>Catálogo</h3>
+                    <p>Las 20 proteínas en tarjetas y una tabla para compararlas.</p>
+                    <a href="paginas/catalogo.html">Ir al catálogo</a>
+                </article>
+                <article class="caja">
+                    <h3>Gold Standard 100% Whey</h3>
+                    <p>Información y vídeo de un clásico de Optimum Nutrition.</p>
+                    <a href="paginas/gold-standard.html">Ver producto destacado</a>
+                </article>
+                <article class="caja">
+                    <h3>Evolate 2.0</h3>
+                    <p>Información y vídeo del aislado de HSN.</p>
+                    <a href="paginas/evolate.html">Ver producto destacado</a>
+                </article>
+                <article class="caja">
+                    <h3>Contacto</h3>
+                    <p>Escríbenos si necesitas ayuda con la web.</p>
+                    <a href="paginas/contacto.html">Ir al formulario</a>
+                </article>
+            </section>
+        </section>
+
+        <!-- Las tres primeras -->
+        <section>
+            <h2>Las 3 con más proteína</h2>
+            <section class="contenedor">
+                <article class="caja">
+                    <h3>Puesto 1: Evocasein 2.0</h3>
+                    <p>HSN</p>
+                    <p class="proteina">87 g de proteína / 100 g</p>
+                </article>
+                <article class="caja">
+                    <h3>Puesto 2: Evolate 2.0</h3>
+                    <p>HSN</p>
+                    <p class="proteina">86 g de proteína / 100 g</p>
+                </article>
+                <article class="caja">
+                    <h3>Puesto 3: 100% Real Whey Isolate</h3>
+                    <p>Prozis</p>
+                    <p class="proteina">86 g de proteína / 100 g</p>
+                </article>
+            </section>
+        </section>
+
+        <!-- Tabla de notas -->
+        <section>
+            <h2>Cómo ponemos la nota</h2>
+            <p>La nota solo depende de la proteína que hay en 100 g. No mide el sabor ni el precio.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Proteína / 100 g</th>
+                            <th>Nota</th>
+                            <th>Lectura</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>85 g o más</td>
+                            <td>5</td>
+                            <td>Excelente</td>
+                        </tr>
+                        <tr>
+                            <td>De 82 a 84 g</td>
+                            <td>4,5</td>
+                            <td>Muy buena</td>
+                        </tr>
+                        <tr>
+                            <td>De 79 a 81 g</td>
+                            <td>4</td>
+                            <td>Buena</td>
+                        </tr>
+                        <tr>
+                            <td>De 76 a 78 g</td>
+                            <td>3,5</td>
+                            <td>Correcta</td>
+                        </tr>
+                        <tr>
+                            <td>Menos de 76 g</td>
+                            <td>3</td>
+                            <td>La más baja</td>
+                        </tr>
+                    </tbody>
+                </table>
+        </section>
+
+        <!-- Preguntas con lista de definiciones -->
+        <section>
+            <h2>Preguntas frecuentes</h2>
+            <dl>
+                <dt>¿Qué diferencia hay entre concentrada y aislada?</dt>
+                <dd>La aislada se filtra más, así que suele tener más proteína y menos grasa y lactosa.</dd>
+                <dt>¿Qué es la caseína?</dt>
+                <dd>Es otra proteína de la leche que se digiere más despacio que el suero.</dd>
+                <dt>¿Hace falta tomar proteína en polvo?</dt>
+                <dd>No es obligatoria, es un complemento. Si eres menor de edad o tienes dudas, consulta antes con un médico.</dd>
+            </dl>
+        </section>
+
+        <!-- Botón para volver arriba -->
+        <a class="subir" href="#arriba">↑</a>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>LaPloteina - Trabajo escolar sin relación con las marcas.</p>
+        <p>Webs oficiales:</p>
+        <p>
+            <a href="https://www.optimumnutrition.com/" target="_blank">Optimum Nutrition</a>
+            <a href="https://myprotein.es/" target="_blank">Myprotein</a>
+            <a href="https://www.hsnstore.com/" target="_blank">HSN</a>
+            <a href="https://www.prozis.com/es/es" target="_blank">Prozis</a>
+            <a href="https://shop.biotechusa.com/" target="_blank">BioTechUSA</a>
+        </p>
+    </footer>
+
+</body>
+</html>
